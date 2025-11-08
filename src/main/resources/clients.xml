@@ -1,0 +1,38 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<clients xmlns="http://example.com/clients">
+    <client>
+        <firstName>Иван</firstName>
+        <lastName>Петров</lastName>
+        <birthDate>1985-03-15</birthDate>
+        <email>ivan.petrov@email.com</email>
+        <phone>+7-905-123-4567</phone>
+        <city>
+            <id>1</id>
+            <name>Москва</name>
+        </city>
+        <country>
+            <id>1</id>
+            <name>Россия</name>
+            <code>RU</code>
+        </country>
+        <clientType>INDIVIDUAL</clientType>
+    </client>
+    <client>
+        <firstName>Анна</firstName>
+        <lastName>Сидорова</lastName>
+        <birthDate>1990-07-22</birthDate>
+        <email>anna.sidorova@email.com</email>
+        <phone>+7-910-987-6543</phone>
+        <city>
+            <id>2</id>
+            <name>Санкт-Петербург</name>
+        </city>
+        <country>
+            <id>1</id>
+            <name>Россия</name>
+            <code>RU</code>
+        </country>
+        <clientType>VIP</clientType>
+    </client>
+</clients>
